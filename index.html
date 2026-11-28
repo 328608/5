@@ -7,7 +7,16 @@
 <meta name="theme-color" content="#0a0b10">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='24' fill='%230a0b10'/%3E%3Ctext x='50' y='68' font-size='52' font-family='sans-serif' font-weight='700' fill='%236ee7f2' text-anchor='middle'%3EL%3C/text%3E%3C/svg%3E">
 <link rel="stylesheet" href="./assets/styles.css">
-</head>
+</head><style>
+  .avatar {
+    width: 132px;
+    height: 132px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 2px solid var(--line);
+    margin-bottom: 28px;
+  }
+</style>
 <body>
 <div class="noise" aria-hidden="true"></div>
 <div class="glow glow-1" aria-hidden="true"></div>
@@ -34,7 +43,7 @@
 <main id="top">
   <!-- Hero -->
   <section class="hero">
-    <p class="eyebrow"><span class="dot"></span> 现居上海 · 可远程协作</p>
+   <img src="1.jpg" alt="我的照片" class="avatar" /> <p class="eyebrow"><span class="dot"></span> 现居郑州 · 可远程协作</p>
     <h1 class="hero-title">
       把狗叫，<br>当成日常。<span class="grad"></span></h1>
     <p class="hero-sub">
@@ -86,7 +95,9 @@
     </div>
     <div class="work-list">
       <article class="card work reveal visible" style="transition-delay: 0ms;">
-        <div class="work-visual v1"><span>Dashboard</span></div>
+        <div class="work-visual v1">
+  <img class="work-shot" src="3.jpg" alt="项目截图" />
+</div>
         <div class="work-body">
           <div class="work-meta"><span>中原区公共厕所</span><span>2024</span></div>
           
@@ -96,7 +107,9 @@
         </div>
       </article>
       <article class="card work reveal visible" style="transition-delay: 70ms;">
-        <div class="work-visual v2"><span>Design System</span></div>
+       <div class="work-visual v2">
+  <img class="work-shot" src="4.jpg" alt="项目截图" />
+</div>
         <div class="work-body">
           <div class="work-meta"><span>商丘医专宿舍</span><span>2023</span></div>
           <h3>狗叫与犬吠</h3>
@@ -106,7 +119,9 @@
         </div>
       </article>
       <article class="card work reveal visible" style="transition-delay: 140ms;">
-        <div class="work-visual v3"><span>Mobile Web</span></div>
+        <div class="work-visual v3">
+  <img class="work-shot" src="5.jpg" alt="项目截图" />
+</div>
         <div class="work-body">
           <div class="work-meta"><span>郑州垃圾站</span><span>2022</span></div>
           <h3><br></h3>
